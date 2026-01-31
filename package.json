@@ -1,0 +1,32 @@
+{
+  "name": "advanced-lua-deobfuscator-bot",
+  "version": "3.0.0",
+  "description": "Advanced WeAreDevs/Moonsec/Prometheus Lua Deobfuscator Bot - Enhanced Edition",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "discord",
+    "deobfuscator",
+    "lua",
+    "luau",
+    "wearedevs",
+    "moonsec",
+    "prometheus"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
